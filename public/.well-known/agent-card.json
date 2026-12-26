@@ -1,0 +1,41 @@
+{
+  "name": "me-agent",
+  "description": "Practical AI assistant powered by Vercel Eve",
+  "version": "1.0.1",
+  "supportedInterfaces": [
+    {
+      "url": "https://me-woad-ten.vercel.app/eve/v1/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["text/plain", "text/markdown"],
+  "capabilities": {
+    "streaming": true,
+    "pushNotifications": false,
+    "extendedAgentCard": false
+  },
+  "skills": [
+    {
+      "id": "general-assistant",
+      "name": "General Assistant",
+      "description": "Helps get work done with clear, direct answers and available tools.",
+      "tags": ["assistant", "eve", "vercel"]
+    }
+  ],
+  "securitySchemes": {
+    "liate_a2a": {
+      "httpAuthSecurityScheme": {
+        "scheme": "bearer"
+      }
+    }
+  },
+  "securityRequirements": [
+    {
+      "schemes": {
+        "liate_a2a": { "list": [] }
+      }
+    }
+  ]
+}
